@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>顧客台帳プラス</title>
+  <rect width="1024" height="1024" fill="#13384A"/>
+  <g>
+    <rect x="218" y="215" width="431" height="549" rx="70" fill="#F4A64A"/>
+    <path d="M321 281v417" fill="none" stroke="#13384A" stroke-width="32" stroke-linecap="round"/>
+    <path d="M461 326h199l146 146v271a66 66 0 0 1-66 66H461a66 66 0 0 1-66-66V392a66 66 0 0 1 66-66Z" fill="#FFFFFF"/>
+    <path d="M660 326v100a46 46 0 0 0 46 46h100Z" fill="#13384A" opacity=".24"/>
+    <path d="M489 547h217M489 640h111" fill="none" stroke="#13384A" stroke-width="43" stroke-linecap="round"/>
+  </g>
+</svg>
